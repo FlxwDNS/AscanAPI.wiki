@@ -4,13 +4,15 @@
 Maven:
 ```xml
 <repository>
-    <id>bytemc</id>
-    <url>/url>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
 </repository>
 
 <dependency>
-    <groupId></groupId>
-    <artifactId></artifactId>
+    <groupId>com.github.FlxwDNS</groupId>
+    <artifactId>AscanAPI</artifactId>
     <version>VERSION</version>
 </dependency>
 ```
+
+Versions: https://jitpack.io/#FlxwDNS/AscanAPI
